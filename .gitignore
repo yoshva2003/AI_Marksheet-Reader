@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Streamlit & Flask temp files
+instance/
+.cache/
+uploads/
+temp/
+*.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# ML-related folders
+models/
+datasets/
+checkpoints/
+runs/
